@@ -1,1 +1,104 @@
-Contoh dokumentasi
+# CONTRIBUTING.md
+
+# Panduan Kontribusi Proyek
+
+## 1. Pendahuluan
+
+Dokumen ini berisi pedoman kontribusi dalam pengembangan proyek. Setiap anggota tim diharapkan mengikuti standar Git agar proses pengembangan perangkat lunak berjalan terstruktur, konsisten, dan mudah dikelola.
+
+## 2. Standar Penamaan Branch
+
+Setiap pekerjaan harus menggunakan branch terpisah sesuai jenis perubahan.
+
+Format penamaan branch:
+
+`jenis/nama-pekerjaan`
+
+Standar branch yang digunakan:
+
+- `feature/`: Penambahan fitur baru.
+- `fix/`: Perbaikan kesalahan atau bug.
+- `hotfix/`: Perbaikan mendesak.
+- `refactor/`: Perubahan struktur kode.
+- `docs/`: Perubahan dokumentasi.
+- `test/`: Penambahan atau perbaikan pengujian.
+- `chore/`: Pemeliharaan proyek.
+
+Contoh:
+- `feature/login-page`
+- `fix/bug-dashboard`
+- `docs/api-reference`
+
+## 3. Standar Commit Message
+
+Proyek menggunakan Conventional Commits dengan format:
+
+`type(scope): description`
+
+Jenis commit yang digunakan:
+
+- `feat`: Menambahkan fitur.
+- `fix`: Memperbaiki bug.
+- `docs`: Mengubah dokumentasi.
+- `style`: Perubahan format kode.
+- `refactor`: Merapikan struktur kode.
+- `test`: Menambahkan pengujian.
+- `chore`: Pemeliharaan proyek.
+
+Contoh:
+- `feat: add login feature`
+- `fix: repair validation error`
+- `docs: update project documentation`
+
+Pesan commit harus singkat, jelas, dan menjelaskan perubahan yang dilakukan.
+
+## 4. Pull Request (PR)
+
+Setiap perubahan yang akan digabungkan ke branch utama harus melalui Pull Request.
+
+Langkah-langkah:
+1. Membuat branch sesuai pekerjaan.
+2. Melakukan perubahan kode.
+3. Menyimpan perubahan menggunakan commit.
+4. Mengunggah branch ke GitHub.
+5. Membuat Pull Request menuju branch main.
+6. Menjelaskan perubahan yang dilakukan.
+7. Menunggu proses pemeriksaan sebelum merge.
+
+## 5. Code Review
+
+Setiap Pull Request harus diperiksa sebelum digabungkan.
+
+Hal yang diperiksa:
+- Kesesuaian kode dengan kebutuhan.
+- Tidak terdapat kesalahan atau bug.
+- Penamaan variabel dan fungsi mudah dipahami.
+- Tidak mengganggu fungsi yang sudah tersedia.
+- Perubahan telah diuji.
+
+## 6. Alur Kerja Git
+
+Alur kerja pengembangan proyek:
+
+1. Mengambil perubahan terbaru dari branch main.
+2. Membuat branch baru.
+3. Melakukan perubahan kode.
+4. Menjalankan pengujian.
+5. Melakukan commit dengan format Conventional Commits.
+6. Melakukan push ke GitHub.
+7. Membuat Pull Request.
+8. Melakukan code review.
+9. Menggabungkan perubahan menggunakan Squash and Merge.
+10. Menghapus branch yang sudah selesai digunakan.
+
+## 7. Aturan Tambahan
+
+- Tidak melakukan perubahan langsung pada branch main.
+- Setiap fitur baru harus menggunakan branch tersendiri.
+- Hindari commit dengan pesan yang tidak jelas.
+- Pastikan kode telah diuji sebelum membuat Pull Request.
+- Jangan mengunggah file rahasia seperti password, token, dan konfigurasi sensitif.
+
+## 8. Penutup
+
+Dengan mengikuti panduan ini, proses kolaborasi pengembangan proyek diharapkan menjadi lebih teratur, mudah dipahami, dan meminimalkan konflik dalam pengelolaan kode menggunakan Git.
